@@ -1,0 +1,172 @@
+{
+  "title": "বিড়ি খাওয়ার ৩ তরিকা",
+  "look": "mahfil",
+  "audio": "Audio/06.mp3",
+  "scenes": [
+    {
+      "tag": "বেনসন",
+      "bg": "mahfil", "tint": "green",
+      "start": 0,
+      "lines": [
+        { "speaker": "huj", "text": "এ বিড়ি খাওয়া যদি জায়েজ থাকত,\nএই হুজুর প্রতিদিন বেনসন খাইতো!", "highlight": ["বেনসন"], "start": 0.29, "end": 3.75 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "poses": [{ "at": 0, "pose": "finger" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none" },
+        { "id": "s1", "kind": "sticker", "style": "thought", "text": "বেনসন 🚬", "x": 560, "y": 380, "enterAt": "L0+2.0" }
+      ]
+    },
+    {
+      "tag": "ইতালির",
+      "bg": "mahfil", "tint": "sunset",
+      "start": 3.75,
+      "lines": [
+        { "speaker": "huj", "text": "আমি ডেইলি খাইতাম বেডা! ওই...\nইতালিরডা খাইতাম, ইতালিরডা!", "highlight": ["ইতালিরডা"], "start": 3.75, "end": 6.84 },
+        { "speaker": "huj", "text": "যেডার ঘেরান আছে...\nচিলকিল্লি চাপ্পাক্কা!", "highlight": ["চিলকিল্লি চাপ্পাক্কা!"], "start": 6.84, "end": 9.44 },
+        { "speaker": "huj", "text": "ওইডা খাইতাম আমি বেডা,\nযদি খাওয়া জায়েজ থাকত!", "highlight": ["যদি"], "start": 9.58, "end": 12.34 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "look": { "glasses": true },
+          "poses": [{ "at": 0, "pose": "vip" }, { "at": "L2", "pose": "finger" }],
+          "moods": [{ "at": 0, "mood": "smug" }, { "at": "L2", "mood": "idle" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "moods": [{ "at": "L1+1", "mood": "laugh" }] },
+        { "id": "s1", "kind": "sticker", "style": "burst", "text": "ইতালিরডা! 😎", "x": 540, "y": 380, "enterAt": "L0+1.0", "exitAt": "L1" },
+        { "id": "s2", "kind": "sticker", "style": "burst", "text": "চিলকিল্লি\nচাপ্পাক্কা!", "x": 540, "y": 380, "enterAt": "L1+0.9", "exitAt": "L2+0.2" },
+        { "id": "s3", "kind": "sticker", "style": "label", "text": "কিন্তু জায়েজ না! ☝️", "x": 540, "y": 390, "enterAt": "L2+1.2" }
+      ]
+    },
+    {
+      "tag": "হারাম",
+      "bg": "mahfil", "tint": "maroon",
+      "start": 12.34,
+      "lines": [
+        { "speaker": "huj", "text": "যে বিড়ি খাওয়া মাকরুহ কয়,\nসে হারামি!", "highlight": ["মাকরুহ"], "start": 12.34, "end": 14.86 },
+        { "speaker": "huj", "text": "ডাইরেক্ট হারাম!\nকথা কন না কেন?", "highlight": ["ডাইরেক্ট হারাম!"], "start": 14.86, "end": 16.54 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none",
+          "poses": [{ "at": 0, "pose": "fist" }, { "at": "L1", "pose": "finger" }], "moods": [{ "at": 0, "mood": "angry" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "text": "ঠিক!!", "signAt": "L1+0.9", "moods": [{ "at": "L1+0.9", "mood": "cheer" }] },
+        { "id": "s1", "kind": "sticker", "style": "tag", "text": "ডাইরেক্ট হারাম!", "x": 540, "y": 390, "enterAt": "L1+0.1" }
+      ],
+      "sfx": [{ "name": "thud", "at": "L1+0.15", "volume": 0.5 }]
+    },
+    {
+      "tag": "একই",
+      "bg": "mahfil", "tint": "maroon",
+      "start": 16.54,
+      "lines": [
+        { "speaker": "huj", "text": "বিড়ি খাওয়া, মুত খাওয়া,\nগু খাওয়া একই!", "highlight": ["একই!"], "start": 16.54, "end": 19.34 },
+        { "speaker": "aud", "text": "(জনতার হাসি)", "box": "yellow", "start": 19.6, "end": 23.6 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none",
+          "poses": [{ "at": 0, "pose": "open" }, { "at": "L1", "pose": "rest" }],
+          "moods": [{ "at": 0, "mood": "angry" }, { "at": "L1", "mood": "laugh" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "moods": [{ "at": "L1", "mood": "laugh" }] },
+        { "id": "s1", "kind": "sticker", "style": "card", "text": "বিড়ি = 💩", "x": 540, "y": 390, "enterAt": "L0+1.4" }
+      ]
+    },
+    {
+      "tag": "৩ তরিকা",
+      "bg": "mahfil", "tint": "green",
+      "start": 23.74,
+      "lines": [
+        { "speaker": "huj", "text": "বিড়িখোর তিন তরিকায় বিড়ি খায়,\nআমার দিকে তাকান।", "highlight": ["তিন তরিকায়"], "start": 23.74, "end": 27.27 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "poses": [{ "at": 0, "pose": "three" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none" },
+        { "id": "s1", "kind": "sticker", "style": "label", "text": "বিড়ি খাওয়ার ৩ তরিকা!", "x": 540, "y": 390, "enterAt": "L0+0.5" }
+      ]
+    },
+    {
+      "tag": "সুখ টান",
+      "bg": "mahfil", "tint": "navy",
+      "start": 27.27,
+      "lines": [
+        { "speaker": "huj", "text": "একটা হইলো সুখ টান।\nযেডা এমপি, মন্ত্রী, বড়লোকেরা টানে।", "highlight": ["সুখ টান"], "start": 27.27, "end": 31.06 },
+        { "speaker": "huj", "text": "হ্যাগো বিড়ি ধরার টাইপ হইলো\nমাথার দিকে, এমনে ধরে!", "highlight": ["মাথার দিকে"], "start": 31.06, "end": 35.19 },
+        { "speaker": "aud", "text": "(হুজুরের ভিআইপি স্টাইল 😎 জনতার হাসি)", "box": "yellow", "start": 35.4, "end": 42.3 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "look": { "glasses": true },
+          "poses": [{ "at": 0, "pose": "finger" }, { "at": "L1+0.6", "pose": "vip" }],
+          "moods": [{ "at": 0, "mood": "idle" }, { "at": "L1+0.6", "mood": "smug" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "moods": [{ "at": "L2", "mood": "laugh" }] },
+        { "id": "s1", "kind": "sticker", "style": "burst", "text": "১. সুখ টান!", "x": 540, "y": 380, "enterAt": "L0+0.4", "exitAt": "L0+2.0" },
+        { "id": "s2", "kind": "sticker", "style": "tag", "text": "এমপি • মন্ত্রী • বড়লোক", "x": 540, "y": 390, "enterAt": "L0+2.1", "exitAt": "L2" },
+        { "id": "s3", "kind": "sticker", "style": "burst", "text": "VIP স্টাইল 😎", "x": 540, "y": 380, "enterAt": "L2+0.2" }
+      ]
+    },
+    {
+      "tag": "ঠিক",
+      "bg": "mahfil", "tint": "green",
+      "start": 42.41,
+      "lines": [
+        { "speaker": "huj", "text": "ঠিক না বেঠিক?", "highlight": [], "start": 42.41, "end": 44.57 },
+        { "speaker": "huj", "text": "আরেকটা... এইডার নাম হইলো সুখ টান।", "highlight": ["সুখ টান"], "start": 44.57, "end": 47.37 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "poses": [{ "at": 0, "pose": "open" }, { "at": "L1", "pose": "finger" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "text": "ঠিক!!", "signAt": "L0+1.0", "signUntil": "L1+0.6",
+          "moods": [{ "at": "L0+1.0", "mood": "cheer" }, { "at": "L1+0.6", "mood": "idle" }] }
+      ]
+    },
+    {
+      "tag": "দুখ টান",
+      "bg": "mahfil", "tint": "night",
+      "start": 47.37,
+      "lines": [
+        { "speaker": "huj", "text": "আরেকটা আছে দুখ টান!", "highlight": ["দুখ টান!"], "start": 47.37, "end": 48.77 },
+        { "speaker": "huj", "text": "হয়তো প্রেমে ছ্যাঁকা খাইছে,\nনয় ব্যবসায় মাইর খাইছে,", "highlight": ["ছ্যাঁকা", "মাইর"], "start": 48.77, "end": 52.68 },
+        { "speaker": "huj", "text": "নয় বউয়ের হাতের\nবটির কোপ খাইছে!", "highlight": ["বটির কোপ"], "start": 52.68, "end": 56.66 },
+        { "speaker": "huj", "text": "কোপ খাইয়া দোকানে বইয়া এইভাবে\nঠান্ডা মাথায় বিড়ি টানে, দেহো!", "highlight": ["ঠান্ডা মাথায়"], "start": 56.66, "end": 60.67 },
+        { "speaker": "aud", "text": "(হুজুরের দুখ টান অভিনয় 😢 জনতার হাসি)", "box": "yellow", "start": 60.9, "end": 68.8 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none",
+          "poses": [{ "at": 0, "pose": "finger" }, { "at": "L1", "pose": "open" }, { "at": "L3+1.6", "pose": "puff" }],
+          "moods": [{ "at": 0, "mood": "idle" }, { "at": "L1", "mood": "sweat" }, { "at": "L3+1.6", "mood": "cry" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "moods": [{ "at": "L2+1.5", "mood": "laugh" }, { "at": "L3", "mood": "idle" }, { "at": "L4", "mood": "laugh" }] },
+        { "id": "s1", "kind": "sticker", "style": "burst", "text": "২. দুখ টান 😢", "x": 540, "y": 380, "enterAt": "L0+0.3", "exitAt": "L1+0.2" },
+        { "id": "s2", "kind": "sticker", "style": "card", "text": "💔\nপ্রেমে ছ্যাঁকা", "x": 190, "y": 660, "enterAt": "L1+0.6", "exitAt": "L3" },
+        { "id": "s3", "kind": "sticker", "style": "card", "text": "😵\nব্যবসায় মাইর", "x": 890, "y": 660, "enterAt": "L1+2.3", "exitAt": "L3" },
+        { "id": "s4", "kind": "sticker", "style": "tag", "text": "🔪 বউয়ের বটির কোপ!", "x": 540, "y": 390, "enterAt": "L2+1.3", "exitAt": "L3+0.3" },
+        { "id": "s5", "kind": "sticker", "style": "thought", "text": "জীবনটাই বিড়ি... 😢", "x": 560, "y": 380, "enterAt": "L4+0.3" }
+      ]
+    },
+    {
+      "tag": "ঠিক",
+      "bg": "mahfil", "tint": "green",
+      "start": 68.96,
+      "lines": [
+        { "speaker": "huj", "text": "ঠিক না বেঠিক?", "highlight": [], "start": 68.96, "end": 71.18 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none", "poses": [{ "at": 0, "pose": "open" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "text": "ঠিক!!", "signAt": "L0+0.9", "moods": [{ "at": "L0+0.9", "mood": "cheer" }] }
+      ]
+    },
+    {
+      "tag": "টুক টান",
+      "bg": "mahfil", "tint": "navy",
+      "start": 71.18,
+      "lines": [
+        { "speaker": "huj", "text": "আরেকটা আছে টুক টান।\nকেবল শিখছে!", "highlight": ["টুক টান"], "start": 71.18, "end": 74.45 },
+        { "speaker": "huj", "text": "কলেজে পড়ে, ১৪ বছরের বয়স,\nবন্ধু-বান্ধব লইয়া কেবল শিখছে।", "highlight": ["১৪ বছরের"], "start": 74.45, "end": 78.49 },
+        { "speaker": "huj", "text": "ওর বিড়ি ধরার স্টাইল হইলো\nহাতের মধ্যে, এমনে থোয়!", "highlight": ["হাতের মধ্যে"], "start": 78.49, "end": 83.12 },
+        { "speaker": "aud", "text": "(জনতার হাসি)", "box": "yellow", "start": 83.3, "end": 86.9 }
+      ],
+      "actors": [
+        { "id": "huj", "kind": "hujur", "x": 540, "y": 1135, "scale": 1.12, "enter": "none",
+          "poses": [{ "at": 0, "pose": "finger" }, { "at": "L2+1.4", "pose": "hide" }],
+          "moods": [{ "at": 0, "mood": "idle" }, { "at": "L2+1.4", "mood": "sweat" }, { "at": "L3", "mood": "laugh" }] },
+        { "id": "aud", "kind": "audience", "x": 540, "y": 1430, "enter": "none", "moods": [{ "at": "L3", "mood": "laugh" }] },
+        { "id": "s1", "kind": "sticker", "style": "burst", "text": "৩. টুক টান 🤫", "x": 540, "y": 380, "enterAt": "L0+0.4", "exitAt": "L1+0.3" },
+        { "id": "s2", "kind": "sticker", "style": "card", "text": "বয়স মাত্র ১৪! 🎒", "x": 540, "y": 390, "enterAt": "L1+0.5", "exitAt": "L2+1.2" },
+        { "id": "s3", "kind": "sticker", "style": "label", "text": "লুকাইয়া টান! 👀", "x": 540, "y": 390, "enterAt": "L2+1.6" }
+      ]
+    }
+  ]
+}

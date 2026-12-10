@@ -1,0 +1,209 @@
+{
+  "title": "ঢেলে দেই?",
+  "look": "mahfil",
+  "audio": "Audio/05.mp3",
+  "scenes": [
+    {
+      "tag": "চা বিরতি",
+      "bg": "mahfil",
+      "tint": "green",
+      "start": 0,
+      "lines": [
+        {
+          "speaker": "huj",
+          "text": "একটু চা খাচ্ছি,\nচা খাবো?",
+          "highlight": [
+            "চা"
+          ],
+          "start": 0.0,
+          "end": 2.65
+        },
+        {
+          "speaker": "huj",
+          "text": "খাই একটু?",
+          "highlight": [],
+          "start": 2.65,
+          "end": 4.35
+        }
+      ],
+      "actors": [
+        {
+          "id": "huj",
+          "kind": "hujur",
+          "x": 540,
+          "y": 1135,
+          "scale": 1.12,
+          "enter": "none",
+          "poses": [
+            {
+              "at": 0,
+              "pose": "sip"
+            },
+            {
+              "at": "L1",
+              "pose": "cup"
+            }
+          ],
+          "moods": [
+            {
+              "at": 0,
+              "mood": "idle"
+            },
+            {
+              "at": "L1",
+              "mood": "smug"
+            }
+          ],
+          "look": {
+            "skin": "#9A6545",
+            "beard": "black",
+            "beardStyle": "trim",
+            "cap": "pagri",
+            "capColor": "#F7F7F2",
+            "shirt": "#F4F3EE",
+            "vest": "none",
+            "shawl": "none",
+            "face": "long"
+          }
+        },
+        {
+          "id": "aud",
+          "kind": "audience",
+          "x": 540,
+          "y": 1430,
+          "enter": "none"
+        },
+        {
+          "id": "s1",
+          "kind": "sticker",
+          "style": "burst",
+          "text": "চা বিরতি ☕",
+          "x": 540,
+          "y": 380,
+          "enterAt": 0.3,
+          "exitAt": "L1"
+        },
+        {
+          "id": "s2",
+          "kind": "sticker",
+          "style": "thought",
+          "text": "খাই একটু? 😋",
+          "x": 560,
+          "y": 380,
+          "enterAt": "L1+0.2"
+        }
+      ]
+    },
+    {
+      "tag": "ঢেলে দেই",
+      "bg": "mahfil",
+      "tint": "maroon",
+      "start": 4.35,
+      "lines": [
+        {
+          "speaker": "huj",
+          "text": "আপনারা খাবেন?",
+          "highlight": [
+            "আপনারা"
+          ],
+          "start": 4.35,
+          "end": 6.35
+        },
+        {
+          "speaker": "huj",
+          "text": "ঢেলে দেই?",
+          "highlight": [
+            "ঢেলে দেই?"
+          ],
+          "start": 6.35,
+          "end": 8.3
+        },
+        {
+          "speaker": "huj",
+          "text": "ঢেলে দেই?",
+          "highlight": [
+            "ঢেলে দেই?"
+          ],
+          "start": 8.3,
+          "end": 11.17
+        }
+      ],
+      "actors": [
+        {
+          "id": "huj",
+          "kind": "hujur",
+          "x": 540,
+          "y": 1135,
+          "scale": 1.12,
+          "enter": "none",
+          "poses": [
+            {
+              "at": 0,
+              "pose": "cup"
+            },
+            {
+              "at": "L1",
+              "pose": "pour"
+            }
+          ],
+          "moods": [
+            {
+              "at": 0,
+              "mood": "idle"
+            },
+            {
+              "at": "L2",
+              "mood": "laugh"
+            }
+          ],
+          "look": {
+            "skin": "#9A6545",
+            "beard": "black",
+            "beardStyle": "trim",
+            "cap": "pagri",
+            "capColor": "#F7F7F2",
+            "shirt": "#F4F3EE",
+            "vest": "none",
+            "shawl": "none",
+            "face": "long"
+          }
+        },
+        {
+          "id": "aud",
+          "kind": "audience",
+          "x": 540,
+          "y": 1430,
+          "enter": "none",
+          "moods": [
+            {
+              "at": "L1",
+              "mood": "cheer"
+            },
+            {
+              "at": "L2",
+              "mood": "laugh"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "kind": "sticker",
+          "style": "card",
+          "text": "খাবো!! 🙋",
+          "x": 185,
+          "y": 780,
+          "enterAt": "L1+0.4"
+        },
+        {
+          "id": "s1",
+          "kind": "sticker",
+          "style": "tag",
+          "text": "ফ্রি চা! ☕",
+          "x": 540,
+          "y": 390,
+          "enterAt": "L1+0.2"
+        }
+      ]
+    }
+  ]
+}

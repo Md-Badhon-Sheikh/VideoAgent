@@ -4,22 +4,33 @@
 export type ActorKind =
   | "eel" | "frog" | "fisherman" | "net" | "pad"
   | "person" | "crowd" | "shadow" | "cow" | "stake" | "bike"
-  | "sign" | "card" | "calendar" | "clock" | "gauge" | "pump" | "stairs" | "podium";
-export type Mood = "idle" | "sweat" | "cry" | "laugh" | "shock" | "sleep" | "cheer" | "shiver";
-export type Pose = "stand" | "raise" | "point" | "both-up" | "call" | "wave" | "shiver" | "hold" | "sit";
-export type Background = "pond" | "field" | "stage" | "dry" | "road" | "night" | "wall";
+  | "sign" | "card" | "calendar" | "clock" | "gauge" | "pump" | "stairs" | "podium"
+  | "hujur" | "audience" | "sticker" | "bed";
+export type Mood = "idle" | "sweat" | "cry" | "laugh" | "shock" | "sleep" | "cheer" | "shiver" | "angry" | "smug" | "groove";
+// person poses, plus the big preacher's poses (rest, finger, three, open, fist, cup, sip, pour)
+export type Pose = "stand" | "raise" | "point" | "both-up" | "call" | "wave" | "shiver" | "hold" | "sit"
+  | "rest" | "finger" | "three" | "open" | "fist" | "cup" | "sip" | "pour";
+export type Background = "pond" | "field" | "stage" | "dry" | "road" | "night" | "wall" | "mahfil" | "room";
+export type Tint = "green" | "maroon" | "navy" | "sunset" | "night" | "day";
 
 // How a person looks (all optional).
 export interface Look {
   skin?: string;
   beard?: "white" | "black" | "grey" | "none";
-  cap?: "tupi" | "pagri" | "helmet" | "mathal" | "none";
+  cap?: "tupi" | "pagri" | "helmet" | "mathal" | "orna" | "net" | "none";
+  capColor?: string; // pagri / tupi band colour
   shirt?: string; // panjabi colour
   pants?: string;
   shawl?: string;
   glasses?: boolean;
   mustache?: boolean;
   hair?: string;
+  earbuds?: boolean; // white earphones in both ears
+  // big preacher (hujur) only
+  vest?: string; // centre panel colour, or "none" for a plain panjabi with buttons
+  beardStyle?: "full" | "trim";
+  specs?: boolean; // clear round glasses
+  face?: "round" | "long";
 }
 export type Enter = "pop" | "slide-left" | "slide-right" | "drop" | "rise" | "none";
 
@@ -77,6 +88,15 @@ export interface Actor {
   level?: number;
   levelTo?: number;
   levelAt?: number;
+  // hujur
+  podium?: boolean;
+  // sticker: burst | tag | label | thought | card
+  style?: string;
+  // audience: signs held up between signAt and signUntil
+  signAt?: number;
+  signUntil?: number;
+  // bed: a wet patch appears at wetAt
+  wetAt?: number;
 }
 
 export interface Bubble {
@@ -95,6 +115,7 @@ export interface Line {
   dur: number;
   audio: string | null; // path under public/
   quote?: boolean; // show in quotes (default: everyone but the narrator)
+  box?: "dark" | "yellow"; // mahfil look: yellow box for the crowd and stage notes
 }
 
 export interface Sfx {
@@ -108,6 +129,7 @@ export interface Scene {
   bg: Background;
   bank?: boolean;
   scroll?: boolean; // road scenes: the road moves (riding)
+  tint?: Tint; // mahfil background colour
   durationInFrames: number;
   lines: Line[];
   actors: Actor[];
@@ -117,6 +139,7 @@ export interface Scene {
 
 export interface StoryProps {
   title: string;
+  look?: "classic" | "mahfil"; // mahfil: no title pill or tag, dark subtitle box
   music: string | null;
   musicVolume: number;
   voiceover?: string | null; // one audio track for the whole video (own-audio mode)

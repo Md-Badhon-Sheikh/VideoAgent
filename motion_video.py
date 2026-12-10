@@ -136,7 +136,7 @@ def build_props(story: dict, build_dir: Path) -> dict:
             enter = a.get("enter", "pop")
             if enter in ("slide-left", "slide-right", "drop"):
                 sfx.append({"name": "whoosh", "at": out["enterAt"] - 2, "volume": 0.35})
-            elif enter == "pop" and a.get("kind") != "pad":
+            elif enter == "pop" and a.get("kind") not in ("pad", "hujur", "audience", "bed"):
                 sfx.append({"name": "pop", "at": out["enterAt"], "volume": 0.25})
             moves = []
             for mv in a.get("moves", []):
@@ -152,7 +152,7 @@ def build_props(story: dict, build_dir: Path) -> dict:
                 out["moods"] = [{"at": t(m["at"]), "mood": m["mood"]} for m in a["moods"]]
             if a.get("poses"):
                 out["poses"] = [{"at": t(m["at"]), "pose": m["pose"]} for m in a["poses"]]
-            for key in ("stampAt", "snapAt", "levelAt"):
+            for key in ("stampAt", "snapAt", "levelAt", "signAt", "signUntil", "wetAt"):
                 if key in a:
                     out[key] = t(a[key])
             if "snapAt" in a:
@@ -178,16 +178,19 @@ def build_props(story: dict, build_dir: Path) -> dict:
             "bg": scene.get("bg", "pond"),
             "bank": bool(scene.get("bank", False)),
             "scroll": bool(scene.get("scroll", False)),
+            **({"tint": scene["tint"]} if "tint" in scene else {}),
             "durationInFrames": _f(scene_len),
             "lines": [{"speaker": l["speaker"], "text": l["text"], "highlight": l.get("highlight", []),
                        "start": _f(l["start_s"]), "dur": _f(l["dur_s"]), "audio": l["file"],
-                       **({"quote": l["quote"]} if "quote" in l else {})} for l in lines],
+                       **({"quote": l["quote"]} if "quote" in l else {}),
+                       **({"box": l["box"]} if "box" in l else {})} for l in lines],
             "actors": actors,
             "bubbles": bubbles,
             "sfx": sfx,
         })
     return {
         "title": story["title"],
+        "look": story.get("look", "classic"),
         "music": "sfx/music.wav" if story.get("music", not own_audio) else None,
         "musicVolume": float(story.get("music_volume", 0.1)),
         "voiceover": f"{rel}/{own_audio.name}" if own_audio else None,

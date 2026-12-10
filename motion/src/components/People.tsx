@@ -11,7 +11,7 @@ const C = theme.colors;
 // Arm angles in degrees: [upper, lower] for [left, right]. 0 = hanging down,
 // 90 = straight out to the side, 180 = straight up; lower is added to upper.
 type Arms = [[number, number], [number, number]];
-const POSES: Record<Pose, Arms> = {
+const POSES: Partial<Record<Pose, Arms>> & { stand: Arms } = {
   stand: [[8, 8], [8, 8]],
   raise: [[8, 8], [165, 8]],
   point: [[8, 8], [95, -8]],
@@ -36,8 +36,8 @@ function currentPose(poses: PoseChange[] | undefined, frame: number): { arms: Ar
     }
   }
   const t = interpolate(frame, [at, at + 7], [0, 1], { ...clamp, easing: theme.ease.out });
-  const a = POSES[prev];
-  const b = POSES[cur];
+  const a = POSES[prev] ?? POSES.stand;
+  const b = POSES[cur] ?? POSES.stand;
   const mix = (i: 0 | 1, j: 0 | 1) => a[i][j] + (b[i][j] - a[i][j]) * t;
   return { arms: [[mix(0, 0), mix(0, 1)], [mix(1, 0), mix(1, 1)]], pose: cur };
 }
@@ -138,6 +138,13 @@ const Head: React.FC<{ look: Look; mood: Mood; frame: number; talking: boolean }
       )}
       {look.cap === "mathal" && (
         <path d="M -86 -326 Q 0 -344 86 -326 L 0 -412 Z" fill={C.hat} stroke={C.ink} strokeWidth={5} strokeLinejoin="round" />
+      )}
+      {look.cap === "orna" && (
+        <g>
+          <path d="M -60 -262 Q -70 -366 0 -366 Q 70 -366 60 -262 Q 48 -330 0 -334 Q -48 -330 -60 -262 Z"
+            fill={look.shawl ?? "#D94F7A"} stroke={C.ink} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M -40 -330 Q -46 -308 -44 -296 M 40 -330 Q 46 -308 44 -296" stroke="#1E1A17" strokeWidth={9} strokeLinecap="round" />
+        </g>
       )}
       {look.cap === "none" && (
         <path d="M -44 -306 Q -46 -352 0 -350 Q 46 -352 44 -306 Q 30 -334 0 -332 Q -30 -334 -44 -306 Z"

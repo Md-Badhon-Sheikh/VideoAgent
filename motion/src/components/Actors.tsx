@@ -4,6 +4,8 @@ import { clamp, theme } from "../theme";
 import type { Actor, ActorKind, Mood } from "../types";
 import { Eye, mouthOpen } from "./parts";
 import { Crowd, Person, Shadow } from "./People";
+import { Audience, Hujur, signLift } from "./Mahfil";
+import { Bed } from "./Home";
 import { Bike, Calendar, Card, Clock, Cow, COW_NECK, Gauge, Podium, Pump, Sign, Stairs, Stake } from "./Things";
 
 const C = theme.colors;
@@ -41,6 +43,10 @@ const HEAD: Record<ActorKind, { x: number; y: number }> = {
   pump: { x: 0, y: -330 },
   stairs: { x: 0, y: 0 },
   podium: { x: 0, y: -200 },
+  hujur: { x: 0, y: -380 },
+  audience: { x: 0, y: -160 },
+  sticker: { x: 0, y: 0 },
+  bed: { x: -250, y: -250 },
 };
 
 export function actorState(a: Actor, frame: number, fps: number, width: number): ActorState {
@@ -354,7 +360,8 @@ export const ActorView: React.FC<{ actor: Actor; speaker?: string }> = ({ actor,
   const moving = (actor.moves ?? []).some((m) => frame >= m.at && frame < m.at + m.dur);
   const flip = actor.flip ? -1 : 1;
   // idle float + emotion shake
-  const shake = st.mood === "laugh" || st.mood === "shock" ? Math.sin(frame * 1.7) * 4
+  const shake = actor.kind === "hujur" || actor.kind === "audience" || actor.kind === "bed" ? 0
+    : st.mood === "laugh" || st.mood === "shock" ? Math.sin(frame * 1.7) * 4
     : st.mood === "shiver" ? Math.sin(frame * 3.1) * 3 : 0;
   const local = frame - (actor.enterAt ?? 0);
   let level = actor.level ?? 1;
@@ -394,6 +401,9 @@ export const ActorView: React.FC<{ actor: Actor; speaker?: string }> = ({ actor,
         {actor.kind === "pump" && <Pump />}
         {actor.kind === "stairs" && <Stairs labels={actor.labels} />}
         {actor.kind === "podium" && <Podium />}
+        {actor.kind === "hujur" && <Hujur look={actor.look} poses={actor.poses} mood={st.mood} frame={frame} talking={talking} podium={actor.podium} />}
+        {actor.kind === "bed" && <Bed frame={frame} mood={st.mood} wetAt={actor.wetAt} />}
+        {actor.kind === "audience" && <Audience count={actor.count} mood={st.mood} frame={frame} signs={actor.text} signK={signLift(actor, frame, fps)} />}
       </g>
       <g opacity={st.opacity}>
         <MoodFx mood={st.mood} hx={head.x + shake} hy={head.y + float} frame={frame} />

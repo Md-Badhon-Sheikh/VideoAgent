@@ -61,9 +61,17 @@ function splitHighlights(text: string, phrases: string[]): { t: string; hi: bool
 
 // The box stays on screen across scenes (it only slides in once, at the very start);
 // the text inside changes with every line.
-export const SubtitleBox: React.FC<{ lines: Line[]; first: boolean }> = ({ lines, first }) => {
+// mahfil look: dark navy box with a gold border; yellow box for the crowd and stage notes
+const BOX = {
+  classic: { top: 1450, bg: C.cream, border: `5px solid ${C.ink}`, radius: 30, color: C.ink, hi: C.highlight, weight: 600, shadow: "0 10px 0 rgba(43,33,24,0.28)" },
+  mahfil: { top: 1440, bg: "#161A2E", border: "6px solid #F2A81D", radius: 22, color: "#FFFFFF", hi: "#FFD54A", weight: 700, shadow: "0 10px 0 rgba(0,0,0,0.35)" },
+  yellow: { top: 1440, bg: "#FFD43B", border: `6px solid ${C.ink}`, radius: 22, color: C.ink, hi: "#B3261E", weight: 700, shadow: "0 10px 0 rgba(0,0,0,0.35)" },
+};
+
+export const SubtitleBox: React.FC<{ lines: Line[]; first: boolean; variant?: "classic" | "mahfil" }> = ({ lines, first, variant = "classic" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const base = BOX[variant];
   const boxIn = first ? spring({ frame, fps, config: theme.spring.smooth }) : 1;
   if (!lines.length) return null;
   // the line on screen = last one that has started; a first line that starts within
@@ -72,9 +80,9 @@ export const SubtitleBox: React.FC<{ lines: Line[]; first: boolean }> = ({ lines
   lines.forEach((l, i) => { if (frame >= l.start) idx = i; });
   if (idx < 0) {
     return (
-      <AbsoluteFill style={{ alignItems: "center", top: 1450, height: 300, justifyContent: "flex-start" }}>
-        <div style={{ width: 940, minHeight: 170, boxSizing: "border-box", background: C.cream, border: `5px solid ${C.ink}`, borderRadius: 30,
-          boxShadow: "0 10px 0 rgba(43,33,24,0.28)", opacity: Math.min(1, boxIn * 2),
+      <AbsoluteFill style={{ alignItems: "center", top: base.top, height: 300, justifyContent: "flex-start" }}>
+        <div style={{ width: 940, minHeight: 170, boxSizing: "border-box", background: base.bg, border: base.border, borderRadius: base.radius,
+          boxShadow: base.shadow, opacity: Math.min(1, boxIn * 2),
           transform: `translateY(${interpolate(boxIn, [0, 1], [80, 0])}px)` }} />
       </AbsoluteFill>
     );
@@ -82,23 +90,24 @@ export const SubtitleBox: React.FC<{ lines: Line[]; first: boolean }> = ({ lines
   const line = lines[idx];
   const local = idx === 0 ? frame : frame - line.start;
   const tIn = spring({ frame: local, fps, config: theme.spring.snappy });
-  const quoted = line.quote ?? line.speaker !== "narrator";
+  const quoted = line.quote ?? (variant === "classic" && line.speaker !== "narrator");
   const parts = splitHighlights(line.text, line.highlight);
+  const box = variant === "mahfil" && line.box === "yellow" ? BOX.yellow : base;
   return (
-    <AbsoluteFill style={{ alignItems: "center", top: 1450, height: 300, justifyContent: "flex-start" }}>
+    <AbsoluteFill style={{ alignItems: "center", top: box.top, height: 300, justifyContent: "flex-start" }}>
       <div style={{
         width: 940, minHeight: 170, boxSizing: "border-box", padding: "26px 40px 18px",
-        background: C.cream, border: `5px solid ${C.ink}`, borderRadius: 30,
-        boxShadow: "0 10px 0 rgba(43,33,24,0.28)", display: "flex", alignItems: "center", justifyContent: "center",
+        background: box.bg, border: box.border, borderRadius: box.radius,
+        boxShadow: box.shadow, display: "flex", alignItems: "center", justifyContent: "center",
         transform: `translateY(${interpolate(boxIn, [0, 1], [80, 0])}px)`, opacity: Math.min(1, boxIn * 2),
       }}>
         <div style={{
-          fontFamily: theme.fonts.body, fontWeight: 600, fontSize: 50, lineHeight: 1.45, color: C.ink, textAlign: "center",
+          fontFamily: theme.fonts.body, fontWeight: box.weight, fontSize: 50, lineHeight: 1.45, color: box.color, textAlign: "center", whiteSpace: "pre-line",
           transform: `translateY(${interpolate(tIn, [0, 1], [16, 0])}px)`, opacity: Math.min(1, tIn * 1.6),
         }}>
           {quoted && "“"}
           {parts.map((p, i) => (
-            <span key={i} style={p.hi ? { color: C.highlight, fontWeight: 700 } : undefined}>{p.t}</span>
+            <span key={i} style={p.hi ? { color: box.hi, fontWeight: 700 } : undefined}>{p.t}</span>
           ))}
           {quoted && "”"}
         </div>

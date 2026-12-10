@@ -5,8 +5,9 @@ import type { Scene, StoryProps } from "./types";
 import { MudFront, SceneBackground } from "./components/Backgrounds";
 import { ActorView } from "./components/Actors";
 import { Finish, KeywordTag, SpeechBubble, SubtitleBox, TitlePill } from "./components/Overlay";
+import { StickerView } from "./components/Mahfil";
 
-const SceneView: React.FC<{ scene: Scene; first: boolean }> = ({ scene, first }) => {
+const SceneView: React.FC<{ scene: Scene; first: boolean; mahfil: boolean }> = ({ scene, first, mahfil }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // the speaker of the line being heard right now talks (mouth moves)
@@ -18,13 +19,14 @@ const SceneView: React.FC<{ scene: Scene; first: boolean }> = ({ scene, first })
     <AbsoluteFill>
       {/* punch-in cut: the new scene lands slightly zoomed and settles */}
       <AbsoluteFill style={{ transform: `scale(${1.07 - 0.07 * enter})` }}>
-        <SceneBackground bg={scene.bg} bank={scene.bank} scroll={scene.scroll} />
-        {scene.actors.map((a) => <ActorView key={a.id} actor={a} speaker={speaking} />)}
+        <SceneBackground bg={scene.bg} bank={scene.bank} scroll={scene.scroll} tint={scene.tint} />
+        {scene.actors.map((a) => a.kind === "sticker" ? null : <ActorView key={a.id} actor={a} speaker={speaking} />)}
+        {scene.actors.map((a) => a.kind === "sticker" ? <StickerView key={a.id} actor={a} /> : null)}
         {scene.bg === "pond" && <MudFront bank={scene.bank} />}
         {scene.bubbles.map((b, i) => byId[b.actor] ? <SpeechBubble key={i} bubble={b} actor={byId[b.actor]} /> : null)}
       </AbsoluteFill>
-      <KeywordTag text={scene.tag} />
-      <SubtitleBox lines={scene.lines} first={first} />
+      {!mahfil && <KeywordTag text={scene.tag} />}
+      <SubtitleBox lines={scene.lines} first={first} variant={mahfil ? "mahfil" : "classic"} />
       {scene.lines.map((l, i) => l.audio ? (
         <Sequence key={`l${i}`} from={l.start} durationInFrames={l.dur + 2}>
           <Audio src={staticFile(l.audio)} />
@@ -48,16 +50,16 @@ const Music: React.FC<{ src: string; volume: number }> = ({ src, volume }) => {
   );
 };
 
-export const Story: React.FC<StoryProps> = ({ title, scenes, music, musicVolume, voiceover, voiceVolume }) => (
+export const Story: React.FC<StoryProps> = ({ title, look, scenes, music, musicVolume, voiceover, voiceVolume }) => (
   <AbsoluteFill style={{ background: theme.colors.skyBottom }}>
     <Series>
       {scenes.map((s, i) => (
         <Series.Sequence key={i} durationInFrames={s.durationInFrames}>
-          <SceneView scene={s} first={i === 0} />
+          <SceneView scene={s} first={i === 0} mahfil={look === "mahfil"} />
         </Series.Sequence>
       ))}
     </Series>
-    <TitlePill text={title} />
+    {look !== "mahfil" && <TitlePill text={title} />}
     <Finish />
     {music && <Music src={music} volume={musicVolume} />}
     {voiceover && <Audio src={staticFile(voiceover)} volume={voiceVolume ?? 1} />}

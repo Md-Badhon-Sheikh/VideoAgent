@@ -1,7 +1,9 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
-import type { Background } from "../types";
+import type { Background, Tint } from "../types";
+import { MahfilBackground } from "./Mahfil";
+import { Room } from "./Home";
 
 const C = theme.colors;
 const L = theme.layout;
@@ -273,7 +275,7 @@ const Wall: React.FC = () => {
   );
 };
 
-export const SceneBackground: React.FC<{ bg: Background; bank?: boolean; scroll?: boolean }> = ({ bg, bank, scroll }) => (
+export const SceneBackground: React.FC<{ bg: Background; bank?: boolean; scroll?: boolean; tint?: Tint }> = ({ bg, bank, scroll, tint }) => (
   <AbsoluteFill>
     {bg === "pond" && <Pond bank={bank} />}
     {bg === "field" && <Field />}
@@ -282,6 +284,8 @@ export const SceneBackground: React.FC<{ bg: Background; bank?: boolean; scroll?
     {bg === "road" && <Road scroll={scroll} />}
     {bg === "night" && <Road night scroll={scroll} />}
     {bg === "wall" && <Wall />}
+    {bg === "mahfil" && <MahfilBackground tint={tint} />}
+    {bg === "room" && <Room tint={tint} />}
   </AbsoluteFill>
 );
 
