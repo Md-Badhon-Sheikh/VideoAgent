@@ -1,0 +1,845 @@
+{
+ "title": "তেল ছাড়া হোন্ডা",
+ "audio": "Audio/04.mp3",
+ "caption": "তেল ছাড়া এক সপ্তাহ গাড়ি চালাইছি 🏍️😄",
+ "scenes": [
+  {
+   "tag": "শেরপুর",
+   "bg": "road",
+   "start": 0,
+   "lines": [
+    {
+     "speaker": "pir",
+     "start": 0.32,
+     "end": 3.67,
+     "text": "চারগাছের পশ্চিম দিয়া একটা গ্রাম আছেন না? গ্রামটার নাম শেরপুর।",
+     "highlight": [
+      "শেরপুর"
+     ]
+    },
+    {
+     "speaker": "pir",
+     "start": 3.67,
+     "end": 5.6,
+     "text": "নাম কি? শেরপুর।",
+     "highlight": [
+      "শেরপুর"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "pir",
+     "kind": "person",
+     "x": 250,
+     "y": 1330,
+     "scale": 1.15,
+     "enter": "pop",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shirt": "#F2EEE3"
+     },
+     "poses": [
+      {
+       "at": 0.6,
+       "pose": "point"
+      },
+      {
+       "at": "L1",
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "sign",
+     "kind": "sign",
+     "x": 730,
+     "y": 1330,
+     "scale": 1.0,
+     "text": "শেরপুর",
+     "stamp": "চারগাছের পশ্চিমে",
+     "enter": "drop",
+     "enterAt": 1.2
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "pir",
+     "text": "শেরপুর!",
+     "at": "L1+0.8",
+     "dur": 1.0,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "tag": "রওয়ানা",
+   "bg": "night",
+   "start": 5.6,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 5.6,
+     "end": 9.28,
+     "text": "শেরপুর থেইকা রাত্রে মাহফিল কইরা রওয়ানা দিছি, আমার মনে নাই গাড়িত যে তেল নাই।",
+     "highlight": [
+      "রাত্রে",
+      "তেল নাই"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": -320,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      },
+      {
+       "beard": "white",
+       "cap": "tupi",
+       "shirt": "#FFFFFF",
+       "shawl": "#8C6A4F"
+      }
+     ],
+     "light": true,
+     "moves": [
+      {
+       "at": 0.1,
+       "dur": 1.6,
+       "x": 500,
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "id": "gauge",
+     "kind": "gauge",
+     "x": 820,
+     "y": 780,
+     "scale": 0.6,
+     "level": 0.04,
+     "text": "তেল",
+     "enter": "pop",
+     "enterAt": 2.2
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "gauge",
+     "text": "!",
+     "at": 2.7,
+     "dur": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "at": 0.1,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "tag": "১০০ সিসি",
+   "bg": "wall",
+   "start": 9.28,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 9.28,
+     "end": 12.66,
+     "text": "আমার হানড্রেড সিসি একটা হিরো হোন্ডা আছিল তখন।",
+     "highlight": [
+      "হিরো হোন্ডা"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 540,
+     "y": 1330,
+     "scale": 1.3,
+     "enter": "pop",
+     "enterAt": 0.1,
+     "moods": [
+      {
+       "at": 3.6,
+       "mood": "shock"
+      },
+      {
+       "at": 4.6,
+       "mood": "idle"
+      }
+     ]
+    },
+    {
+     "id": "card",
+     "kind": "card",
+     "x": 540,
+     "y": 590,
+     "scale": 0.9,
+     "text": "১০০ সিসি",
+     "enter": "pop",
+     "enterAt": 0.9
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "bike",
+     "text": "ভ্রুম ভ্রুম!",
+     "at": 3.7,
+     "dur": 1.4,
+     "side": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "at": 3.6,
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "tag": "২০০১",
+   "bg": "wall",
+   "start": 16.1,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 16.1,
+     "end": 18.5,
+     "text": "২০০১ সালের কথা।",
+     "highlight": [
+      "২০০১"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "x": 540,
+     "y": 900,
+     "scale": 1.4,
+     "text": "২০০১",
+     "stamp": "সাল",
+     "pages": [
+      "১৯৯৯",
+      "২০০০",
+      "২০০১"
+     ],
+     "enter": "drop",
+     "enterAt": 0.05
+    }
+   ]
+  },
+  {
+   "tag": "বাড়ি ফেরা",
+   "bg": "night",
+   "scroll": true,
+   "start": 18.8,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 18.8,
+     "end": 22.8,
+     "text": "শেরপুর থেইকা মাহফিল কইরা রওয়ানা দিছি বাড়িতে আসবো।",
+     "highlight": [
+      "বাড়িতে"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      },
+      {
+       "beard": "white",
+       "cap": "tupi",
+       "shirt": "#FFFFFF",
+       "shawl": "#8C6A4F"
+      }
+     ],
+     "spin": true,
+     "light": true
+    }
+   ]
+  },
+  {
+   "tag": "তেল শেষ",
+   "bg": "night",
+   "start": 23.05,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 23.05,
+     "end": 26.55,
+     "text": "বাদুর বাজার পাইয়া গাড়ির তেল শেষ।",
+     "highlight": [
+      "তেল শেষ"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      },
+      {
+       "beard": "white",
+       "cap": "tupi",
+       "shirt": "#FFFFFF",
+       "shawl": "#8C6A4F"
+      }
+     ],
+     "light": true,
+     "moves": [
+      {
+       "at": 0,
+       "dur": 1.7,
+       "x": 640,
+       "y": 1300
+      }
+     ],
+     "moods": [
+      {
+       "at": 1.5,
+       "mood": "shock"
+      }
+     ]
+    },
+    {
+     "id": "gauge",
+     "kind": "gauge",
+     "x": 250,
+     "y": 780,
+     "scale": 0.6,
+     "level": 0.12,
+     "levelTo": 0.0,
+     "levelAt": 1.2,
+     "text": "তেল",
+     "enter": "pop",
+     "enterAt": 0.3
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "bike",
+     "text": "হায় হায়!",
+     "at": 2.3,
+     "dur": 1.2,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "tag": "বাদুর বাজার",
+   "bg": "night",
+   "start": 26.9,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 26.9,
+     "end": 30.33,
+     "text": "বাদুর বাজার চিনেন আপনারা? তিন লাখ পীরের পশ্চিমে।",
+     "highlight": [
+      "বাদুর বাজার",
+      "তিন লাখ পীরের"
+     ]
+    },
+    {
+     "speaker": "narrator",
+     "start": 30.33,
+     "end": 34.29,
+     "text": "তিন লাখ পীরের পশ্চিম দিকে। বাদুর বাজার চিনেন?",
+     "highlight": [
+      "বাদুর বাজার"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 290,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      },
+      {
+       "beard": "white",
+       "cap": "tupi",
+       "shirt": "#FFFFFF",
+       "shawl": "#8C6A4F"
+      }
+     ]
+    },
+    {
+     "id": "sign",
+     "kind": "sign",
+     "x": 760,
+     "y": 1330,
+     "scale": 1.0,
+     "text": "বাদুর বাজার",
+     "stamp": "তিন লাখ পীর →",
+     "enter": "drop",
+     "enterAt": 0.4
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "bike",
+     "text": "?",
+     "at": "L1+0.6",
+     "dur": 1.2,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "tag": "রাত ৩টা",
+   "bg": "night",
+   "start": 34.62,
+   "lines": [
+    {
+     "speaker": "bike.0",
+     "start": 34.62,
+     "end": 38.64,
+     "text": "তেল শেষ। আমি কই, আব্বা তেল শেষ, এহন কী করব? রাত্র বাজে তিনটা, কুয়াশা।",
+     "highlight": [
+      "রাত্র বাজে তিনটা",
+      "কুয়াশা"
+     ],
+     "quote": false
+    },
+    {
+     "speaker": "narrator",
+     "start": 38.64,
+     "end": 41.04,
+     "text": "শীতের রাত।",
+     "highlight": [
+      "শীতের রাত"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      },
+      {
+       "beard": "white",
+       "cap": "tupi",
+       "shirt": "#FFFFFF",
+       "shawl": "#8C6A4F"
+      }
+     ],
+     "moods": [
+      {
+       "at": "L1",
+       "mood": "shiver"
+      }
+     ]
+    },
+    {
+     "id": "clock",
+     "kind": "clock",
+     "x": 240,
+     "y": 780,
+     "scale": 0.75,
+     "text": "3",
+     "enter": "pop",
+     "enterAt": 2.4
+    }
+   ]
+  },
+  {
+   "tag": "টাঙ্কি",
+   "bg": "night",
+   "start": 41.04,
+   "lines": [
+    {
+     "speaker": "abba",
+     "start": 41.04,
+     "end": 43.81,
+     "text": "আব্বা কইল, গাড়ি থেকে নামো। নামছি।",
+     "highlight": [
+      "গাড়ি থেকে নামো"
+     ],
+     "quote": false
+    },
+    {
+     "speaker": "abba",
+     "start": 43.81,
+     "end": 46.4,
+     "text": "টাঙ্কিটা খোলো। খুলছি।",
+     "highlight": [
+      "টাঙ্কিটা খোলো"
+     ],
+     "quote": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none"
+    },
+    {
+     "id": "abba",
+     "kind": "person",
+     "x": 190,
+     "y": 1330,
+     "scale": 1.1,
+     "enter": "pop",
+     "look": {
+      "beard": "white",
+      "cap": "tupi",
+      "shirt": "#FFFFFF",
+      "shawl": "#8C6A4F"
+     },
+     "poses": [
+      {
+       "at": 0.4,
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "id": "son",
+     "kind": "person",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.1,
+     "enter": "pop",
+     "enterAt": "L0+1.9",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shirt": "#F2EEE3"
+     },
+     "poses": [
+      {
+       "at": "L1+1.3",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "son",
+     "text": "নামছি!",
+     "at": "L0+2.0",
+     "dur": 0.9,
+     "side": "left"
+    },
+    {
+     "actor": "son",
+     "text": "খুলছি!",
+     "at": "L1+1.4",
+     "dur": 1.1,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "tag": "স্টার্ট",
+   "bg": "night",
+   "start": 48.07,
+   "lines": [
+    {
+     "speaker": "abba",
+     "start": 48.07,
+     "end": 51.5,
+     "text": "লাগাও। লাগাইছি। স্টার্ট দেও।",
+     "highlight": [
+      "স্টার্ট দেও"
+     ],
+     "quote": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "light": true,
+     "moods": [
+      {
+       "at": 2.9,
+       "mood": "shock"
+      }
+     ],
+     "moves": [
+      {
+       "at": 3.1,
+       "dur": 0.3,
+       "x": 575,
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "id": "abba",
+     "kind": "person",
+     "x": 190,
+     "y": 1330,
+     "scale": 1.1,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "tupi",
+      "shirt": "#FFFFFF",
+      "shawl": "#8C6A4F"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "point"
+      },
+      {
+       "at": 2.8,
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "son",
+     "kind": "person",
+     "x": 880,
+     "y": 1330,
+     "scale": 1.1,
+     "enter": "none",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shirt": "#F2EEE3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "hold"
+      },
+      {
+       "at": 2.9,
+       "pose": "both-up"
+      }
+     ],
+     "moods": [
+      {
+       "at": 2.9,
+       "mood": "laugh"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "bike",
+     "text": "ভ্রুম!",
+     "at": 3.0,
+     "dur": 1.0,
+     "side": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "at": 2.9,
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "tag": "এক সপ্তাহ",
+   "bg": "road",
+   "scroll": true,
+   "start": 51.6,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 51.6,
+     "end": 53.87,
+     "text": "এক স্টার্টে বাড়িতে তো আইছি আইছি,",
+     "highlight": [
+      "এক স্টার্টে"
+     ]
+    },
+    {
+     "speaker": "narrator",
+     "start": 53.87,
+     "end": 56.79,
+     "text": "তেল ছাড়া এক সপ্তাহ গাড়ি চালাইছি।",
+     "highlight": [
+      "তেল ছাড়া এক সপ্তাহ"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 540,
+     "y": 1300,
+     "scale": 1.15,
+     "enter": "none",
+     "spin": true,
+     "riders": [
+      {
+       "beard": "black",
+       "cap": "tupi",
+       "shirt": "#F2EEE3"
+      }
+     ]
+    },
+    {
+     "id": "gauge",
+     "kind": "gauge",
+     "x": 250,
+     "y": 780,
+     "scale": 0.55,
+     "level": 0.0,
+     "text": "তেল",
+     "enter": "pop",
+     "enterAt": 0.4
+    },
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "x": 820,
+     "y": 760,
+     "scale": 0.7,
+     "stamp": "দিন",
+     "pages": [
+      "১",
+      "২",
+      "৩",
+      "৪",
+      "৫",
+      "৬",
+      "৭"
+     ],
+     "enter": "pop",
+     "enterAt": "L1"
+    }
+   ]
+  },
+  {
+   "tag": "তেল ভরো",
+   "bg": "road",
+   "start": 57.1,
+   "lines": [
+    {
+     "speaker": "abba",
+     "start": 57.1,
+     "end": 60.5,
+     "text": "আব্বা কয়, আর না। এবার তেল ভরাইয়া লও।",
+     "highlight": [
+      "তেল ভরাইয়া লও"
+     ],
+     "quote": false
+    }
+   ],
+   "actors": [
+    {
+     "id": "bike",
+     "kind": "bike",
+     "x": 560,
+     "y": 1300,
+     "scale": 1.0,
+     "enter": "none"
+    },
+    {
+     "id": "abba",
+     "kind": "person",
+     "x": 190,
+     "y": 1330,
+     "scale": 1.1,
+     "enter": "pop",
+     "look": {
+      "beard": "white",
+      "cap": "tupi",
+      "shirt": "#FFFFFF",
+      "shawl": "#8C6A4F"
+     },
+     "poses": [
+      {
+       "at": 0.8,
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "id": "pump",
+     "kind": "pump",
+     "x": 900,
+     "y": 1330,
+     "scale": 1.0,
+     "enter": "drop",
+     "enterAt": 1.6
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "abba",
+     "text": "আর না!",
+     "at": 0.9,
+     "dur": 1.2,
+     "side": "right"
+    }
+   ]
+  }
+ ]
+}

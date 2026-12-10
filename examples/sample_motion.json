@@ -1,0 +1,101 @@
+{
+  "title": "অ ব্যাঙ ভাই",
+  "caption": "বুদ্ধি না খাটাইলে কপালে এমনই থাকে 🐸😂",
+  "hashtags": ["কার্টুন", "বাংলাকার্টুন", "funny", "bangla"],
+  "music": true,
+  "music_volume": 0.1,
+  "voices": {
+    "narrator": {"voice": "bn-BD-PradeepNeural", "rate": "+4%", "pitch": "+0Hz"},
+    "eel": {"voice": "bn-BD-NabanitaNeural", "rate": "+8%", "pitch": "+25Hz"},
+    "frog": {"voice": "bn-BD-PradeepNeural", "rate": "+14%", "pitch": "+45Hz"},
+    "man": {"voice": "bn-IN-BashkarNeural", "rate": "-2%", "pitch": "-10Hz"}
+  },
+  "scenes": [
+    {
+      "tag": "পুকুর", "bg": "pond",
+      "lines": [
+        {"speaker": "narrator", "text": "এক পুকুরে থাকত এক অলস ব্যাঙ, আর এক চালাক বাইম মাছ।", "highlight": ["অলস ব্যাঙ", "চালাক বাইম মাছ"]}
+      ],
+      "actors": [
+        {"id": "pad", "kind": "pad", "x": 330, "y": 662, "enter": "pop", "enterAt": 0.05},
+        {"id": "frog", "kind": "frog", "x": 330, "y": 656, "scale": 0.85, "onPad": true, "enter": "pop", "enterAt": 0.2,
+         "moods": [{"at": 0, "mood": "sleep"}]},
+        {"id": "eel", "kind": "eel", "x": 560, "y": 1080, "enter": "slide-left", "enterAt": "L0+1.5"}
+      ],
+      "bubbles": [{"actor": "eel", "text": "হুঁ...", "at": "L0+2.4", "dur": 1.5}]
+    },
+    {
+      "tag": "জাল", "bg": "pond", "bank": true,
+      "lines": [
+        {"speaker": "narrator", "text": "হঠাৎ পাড়ে এসে দাঁড়াল এক জেলে, হাতে বিশাল জাল!", "highlight": ["জেলে", "বিশাল জাল"]},
+        {"speaker": "man", "text": "আইজকা পুকুরের সব মাছ ধরমু!", "highlight": ["সব মাছ"]}
+      ],
+      "actors": [
+        {"id": "pad", "kind": "pad", "x": 330, "y": 662, "enter": "none"},
+        {"id": "frog", "kind": "frog", "x": 330, "y": 656, "scale": 0.85, "onPad": true, "enter": "none",
+         "moods": [{"at": 0, "mood": "sleep"}, {"at": "L0+1.6", "mood": "shock"}]},
+        {"id": "eel", "kind": "eel", "x": 560, "y": 1080, "enter": "none", "moods": [{"at": "L1+0.4", "mood": "shock"}]},
+        {"id": "man", "kind": "fisherman", "x": 975, "y": 628, "scale": 0.9, "flip": true, "enter": "slide-right", "enterAt": 0.3},
+        {"id": "net", "kind": "net", "x": 660, "y": 330, "scale": 0.8, "enter": "drop", "enterAt": "L1+0.1",
+         "moves": [{"at": "L1.end-0.1", "dur": 0.45, "x": 640, "y": 690}]}
+      ],
+      "bubbles": [
+        {"actor": "frog", "text": "!", "at": "L0+1.6", "dur": 1.1},
+        {"actor": "eel", "text": "?", "at": "L1+0.5", "dur": 1.2}
+      ],
+      "sfx": [{"name": "splash", "at": "L1.end+0.3", "volume": 0.6}]
+    },
+    {
+      "tag": "বুদ্ধি", "bg": "pond", "bank": true,
+      "lines": [
+        {"speaker": "eel", "text": "ব্যাঙ ভাই, তাড়াতাড়ি কাদার ভিতরে লুকাও!", "highlight": ["কাদার ভিতরে"]},
+        {"speaker": "frog", "text": "আমি তো এক লাফে পাড়ে উইঠা যামু!", "highlight": ["এক লাফে"]}
+      ],
+      "actors": [
+        {"id": "pad", "kind": "pad", "x": 330, "y": 662, "enter": "none"},
+        {"id": "frog", "kind": "frog", "x": 330, "y": 656, "scale": 0.85, "onPad": true, "enter": "none",
+         "moods": [{"at": 0, "mood": "sweat"}, {"at": "L1", "mood": "idle"}]},
+        {"id": "eel", "kind": "eel", "x": 560, "y": 1080, "enter": "none",
+         "moves": [{"at": "L1+0.3", "dur": 0.7, "x": 470, "y": 1440, "rot": 90}]},
+        {"id": "man", "kind": "fisherman", "x": 975, "y": 628, "scale": 0.9, "flip": true, "enter": "none"},
+        {"id": "net", "kind": "net", "x": 640, "y": 690, "scale": 0.8, "enter": "none"}
+      ],
+      "sfx": [{"name": "whoosh", "at": "L1+0.3", "volume": 0.4}]
+    },
+    {
+      "tag": "লাফ", "bg": "pond", "bank": true,
+      "lines": [
+        {"speaker": "narrator", "text": "ব্যাঙ দিল এক লাফ, আর পড়ল সোজা জেলের মাথায়!", "highlight": ["জেলের মাথায়"]},
+        {"speaker": "man", "text": "ওরে বাবা রে!", "highlight": ["বাবা রে"]}
+      ],
+      "actors": [
+        {"id": "pad", "kind": "pad", "x": 330, "y": 662, "enter": "none"},
+        {"id": "frog", "kind": "frog", "x": 330, "y": 656, "scale": 0.85, "enter": "none",
+         "moves": [{"at": "L0+1.1", "dur": 0.8, "x": 975, "y": 244, "arc": 200}],
+         "moods": [{"at": "L0+1.9", "mood": "shock"}]},
+        {"id": "eel", "kind": "eel", "x": 470, "y": 1440, "rot": 90, "enter": "none"},
+        {"id": "man", "kind": "fisherman", "x": 975, "y": 628, "scale": 0.9, "flip": true, "enter": "none",
+         "moods": [{"at": "L0+1.9", "mood": "shock"}]},
+        {"id": "net", "kind": "net", "x": 640, "y": 690, "scale": 0.8, "enter": "none"}
+      ],
+      "bubbles": [{"actor": "frog", "text": "উফ!", "at": "L0+2.1", "dur": 1.3}]
+    },
+    {
+      "tag": "কপাল", "bg": "pond", "bank": true, "min_seconds": 4.5,
+      "lines": [
+        {"speaker": "eel", "text": "হা হা! বুদ্ধি না খাটাইলে কপালে এমনই থাকে।", "highlight": ["বুদ্ধি", "কপালে"]}
+      ],
+      "actors": [
+        {"id": "pad", "kind": "pad", "x": 330, "y": 662, "enter": "none"},
+        {"id": "eel", "kind": "eel", "x": 470, "y": 1440, "rot": 90, "enter": "none",
+         "moves": [{"at": 0.2, "dur": 0.6, "x": 470, "y": 1210, "rot": -90}],
+         "moods": [{"at": 0.7, "mood": "laugh"}]},
+        {"id": "man", "kind": "fisherman", "x": 975, "y": 628, "scale": 0.9, "flip": true, "enter": "none",
+         "moods": [{"at": 0, "mood": "cry"}]},
+        {"id": "frog", "kind": "frog", "x": 975, "y": 244, "scale": 0.85, "enter": "none", "moods": [{"at": 0, "mood": "cry"}]},
+        {"id": "net", "kind": "net", "x": 640, "y": 690, "scale": 0.8, "enter": "none"}
+      ],
+      "bubbles": [{"actor": "eel", "text": "হা হা!", "at": 0.9, "dur": 1.6}]
+    }
+  ]
+}

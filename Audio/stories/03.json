@@ -1,0 +1,727 @@
+{
+ "title": "গরুও কথা মানে",
+ "audio": "Audio/03.mp3",
+ "caption": "দেখ, গরু পর্যন্ত আমাদের কথা মানে 🐄😄",
+ "scenes": [
+  {
+   "tag": "রশি",
+   "bg": "field",
+   "start": 0,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 0.0,
+     "end": 3.73,
+     "text": "ডাকের সঙ্গে সঙ্গে গরুটা রশি ছিঁড়া",
+     "highlight": [
+      "রশি ছিঁড়া"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "stake",
+     "kind": "stake",
+     "x": 330,
+     "y": 1390,
+     "scale": 1.1,
+     "enter": "pop"
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 650,
+     "y": 1400,
+     "scale": 1.1,
+     "flip": true,
+     "enter": "pop",
+     "enterAt": 0.1,
+     "rope": {
+      "x": 330,
+      "y": 1298
+     },
+     "snapAt": 2.6,
+     "moods": [
+      {
+       "at": 1.4,
+       "mood": "shock"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "cow",
+     "text": "হাম্বা!",
+     "at": 2.7,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "tag": "দৌড়",
+   "bg": "field",
+   "start": 3.73,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 3.73,
+     "end": 7.95,
+     "text": "দৌড় দিয়ে আইসা দাদাজানের সামনে আইসা দাঁড়ায়।",
+     "highlight": [
+      "দৌড় দিয়ে",
+      "দাদাজানের সামনে"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "pop",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "raise"
+      }
+     ],
+     "moods": [
+      {
+       "at": 2.9,
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 1300,
+     "y": 1400,
+     "scale": 1.0,
+     "flip": true,
+     "enter": "none",
+     "moves": [
+      {
+       "at": 0.2,
+       "dur": 2.4,
+       "x": 560,
+       "y": 1400
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.3,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "tag": "দূরে গরু",
+   "bg": "field",
+   "start": 7.95,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 7.95,
+     "end": 10.87,
+     "text": "দূরে একটা গরু বান্ধা,",
+     "highlight": [
+      "গরু বান্ধা"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "slide-left",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     }
+    },
+    {
+     "id": "stake",
+     "kind": "stake",
+     "x": 700,
+     "y": 1215,
+     "scale": 0.55,
+     "enter": "none"
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 870,
+     "y": 1215,
+     "scale": 0.55,
+     "flip": true,
+     "enter": "pop",
+     "rope": {
+      "x": 700,
+      "y": 1169
+     },
+     "enterAt": 0.6
+    }
+   ]
+  },
+  {
+   "tag": "দাদাজান",
+   "bg": "field",
+   "start": 10.87,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 10.87,
+     "end": 14.88,
+     "text": "দাদাজান রহমাতুল্লাহি আলাইহি হাত উপরের দিকে উঠাইয়া",
+     "highlight": [
+      "হাত উপরের দিকে"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 2.0,
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "stake",
+     "kind": "stake",
+     "x": 700,
+     "y": 1215,
+     "scale": 0.55,
+     "enter": "none"
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 870,
+     "y": 1215,
+     "scale": 0.55,
+     "flip": true,
+     "enter": "none",
+     "rope": {
+      "x": 700,
+      "y": 1169
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ডাক",
+   "bg": "field",
+   "start": 14.88,
+   "lines": [
+    {
+     "speaker": "dada",
+     "start": 14.88,
+     "end": 19.97,
+     "text": "ডাক দিয়া বলে, গরু এদিকে আও।",
+     "highlight": [
+      "গরু এদিকে আও"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "raise"
+      },
+      {
+       "at": 1.6,
+       "pose": "call"
+      }
+     ]
+    },
+    {
+     "id": "stake",
+     "kind": "stake",
+     "x": 700,
+     "y": 1215,
+     "scale": 0.55,
+     "enter": "none"
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 870,
+     "y": 1215,
+     "scale": 0.55,
+     "flip": true,
+     "enter": "none",
+     "rope": {
+      "x": 700,
+      "y": 1169
+     },
+     "moods": [
+      {
+       "at": 3.6,
+       "mood": "shock"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "dada",
+     "text": "গরু এদিকে আও!",
+     "at": 2.2,
+     "dur": 2.4,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "tag": "রশি ছিঁড়া",
+   "bg": "field",
+   "start": 19.97,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 19.97,
+     "end": 24.81,
+     "text": "ডাকের সঙ্গে সঙ্গে গরুটা রশি ছিঁড়া",
+     "highlight": [
+      "রশি ছিঁড়া"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "call"
+      }
+     ]
+    },
+    {
+     "id": "stake",
+     "kind": "stake",
+     "x": 700,
+     "y": 1215,
+     "scale": 0.55,
+     "enter": "none"
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 870,
+     "y": 1215,
+     "scale": 0.55,
+     "flip": true,
+     "enter": "none",
+     "rope": {
+      "x": 700,
+      "y": 1169
+     },
+     "snapAt": 2.8,
+     "moods": [
+      {
+       "at": 1.8,
+       "mood": "shock"
+      }
+     ],
+     "moves": [
+      {
+       "at": 3.3,
+       "dur": 1.4,
+       "x": 420,
+       "y": 1215
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "cow",
+     "text": "!",
+     "at": 1.8,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "tag": "দৌড়",
+   "bg": "field",
+   "start": 24.81,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "start": 24.81,
+     "end": 30.08,
+     "text": "দৌড় দিয়ে আইসা দাদাজানের সামনে আইসা দাঁড়ায়।",
+     "highlight": [
+      "দাদাজানের সামনে"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 190,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "call"
+      },
+      {
+       "at": 3.0,
+       "pose": "raise"
+      }
+     ],
+     "moods": [
+      {
+       "at": 3.0,
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 1300,
+     "y": 1400,
+     "scale": 1.0,
+     "flip": true,
+     "enter": "none",
+     "moves": [
+      {
+       "at": 0.3,
+       "dur": 2.6,
+       "x": 560,
+       "y": 1400
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "cow",
+     "text": "হাম্বা!",
+     "at": 3.4,
+     "dur": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.4,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "tag": "দুনিয়ার মানুষ",
+   "bg": "field",
+   "start": 30.08,
+   "lines": [
+    {
+     "speaker": "dada",
+     "start": 30.08,
+     "end": 36.32,
+     "text": "তখন দাদাজান বলেন, ওরে দুনিয়ার মানুষ,",
+     "highlight": [
+      "দুনিয়ার মানুষ"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 470,
+     "y": 1400,
+     "scale": 0.85,
+     "flip": true,
+     "enter": "none"
+    },
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 170,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 1.6,
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "id": "crowd",
+     "kind": "crowd",
+     "x": 850,
+     "y": 1445,
+     "count": 3,
+     "scale": 0.85,
+     "enter": "rise",
+     "enterAt": 1.8
+    }
+   ]
+  },
+  {
+   "tag": "শুনলি না",
+   "bg": "field",
+   "start": 36.32,
+   "lines": [
+    {
+     "speaker": "dada",
+     "start": 36.32,
+     "end": 41.56,
+     "text": "তোরা আমাদের কথা শুনলিনা,",
+     "highlight": [
+      "শুনলিনা"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 470,
+     "y": 1400,
+     "scale": 0.85,
+     "flip": true,
+     "enter": "none"
+    },
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 170,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "point"
+      },
+      {
+       "at": 2.4,
+       "pose": "both-up"
+      }
+     ],
+     "moods": [
+      {
+       "at": 1.0,
+       "mood": "sweat"
+      }
+     ]
+    },
+    {
+     "id": "crowd",
+     "kind": "crowd",
+     "x": 850,
+     "y": 1445,
+     "count": 3,
+     "scale": 0.85,
+     "enter": "none",
+     "moods": [
+      {
+       "at": 0.6,
+       "mood": "sleep"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "crowd",
+     "text": "হুহ্‌",
+     "at": 1.0,
+     "dur": 1.4,
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "tag": "গরুও মানে",
+   "bg": "field",
+   "start": 41.56,
+   "lines": [
+    {
+     "speaker": "dada",
+     "start": 41.56,
+     "end": 46.65,
+     "text": "দেখ, গরু পর্যন্ত আমাদের কথা মানে।",
+     "highlight": [
+      "গরু পর্যন্ত"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "cow",
+     "kind": "cow",
+     "x": 470,
+     "y": 1400,
+     "scale": 0.85,
+     "flip": true,
+     "enter": "none",
+     "moods": [
+      {
+       "at": 2.0,
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "dada",
+     "kind": "person",
+     "x": 170,
+     "y": 1385,
+     "scale": 1.2,
+     "enter": "none",
+     "look": {
+      "beard": "white",
+      "cap": "pagri",
+      "shirt": "#FFFFFF",
+      "shawl": "#D9C9A3"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "both-up"
+      },
+      {
+       "at": 0.6,
+       "pose": "point"
+      },
+      {
+       "at": 5.2,
+       "pose": "raise"
+      }
+     ],
+     "moods": [
+      {
+       "at": 5.2,
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "crowd",
+     "kind": "crowd",
+     "x": 850,
+     "y": 1445,
+     "count": 3,
+     "scale": 0.85,
+     "enter": "none",
+     "moods": [
+      {
+       "at": 0,
+       "mood": "sleep"
+      },
+      {
+       "at": 1.2,
+       "mood": "shock"
+      },
+      {
+       "at": 5.2,
+       "mood": "cheer"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "cow",
+     "text": "হাম্বা!",
+     "at": 2.4,
+     "dur": 1.6
+    },
+    {
+     "actor": "crowd",
+     "text": "ওরে বাবা!",
+     "at": 5.4,
+     "dur": 3.0,
+     "side": "left"
+    }
+   ]
+  }
+ ]
+}

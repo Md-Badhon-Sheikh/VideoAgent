@@ -1,0 +1,82 @@
+{
+  "title": "কে ঢুকাইছে?",
+  "audio": "Audio/AQO4_69dcBeyyV1X2tDpRr82CLSW5I9KETPesUQp5NcfkrLY1D4Oq-OV-5RVXQ_dBgnR_s03e4FRawlwXrRXtT9WP-lLe9UZTiVfmm5n7w6ZBA.mp3",
+  "caption": "এইডা কে ঢুকাইছে? 😄",
+  "scenes": [
+    {
+      "tag": "বয়ান", "bg": "stage", "start": 0,
+      "lines": [{"speaker": "pir", "start": 0.0, "end": 2.0, "text": "আমার বয়ান রাজনীতিমুক্ত,", "highlight": ["রাজনীতিমুক্ত"]}],
+      "actors": [
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "rise", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": 0.2, "pose": "raise"}]},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "rise", "enterAt": 0.1},
+        {"id": "card", "kind": "card", "x": 290, "y": 720, "scale": 0.82, "text": "বয়ান", "stamp": "রাজনীতিমুক্ত", "stampAt": 1.0, "enter": "pop", "enterAt": 0.25}
+      ]
+    },
+    {
+      "tag": "পীর-মুরিদী", "bg": "stage", "start": 2.36,
+      "lines": [{"speaker": "pir", "start": 2.36, "end": 4.83, "text": "আমার পীর-মুরিদী রাজনীতিমুক্ত,", "highlight": ["রাজনীতিমুক্ত"]}],
+      "actors": [
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "none", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": -1, "pose": "raise"}, {"at": 0.3, "pose": "point"}]},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "none"},
+        {"id": "card", "kind": "card", "x": 290, "y": 720, "scale": 0.82, "text": "পীর-মুরিদী", "stamp": "রাজনীতিমুক্ত", "stampAt": 1.25, "enter": "pop", "enterAt": 0.1}
+      ]
+    },
+    {
+      "tag": "দল", "bg": "stage", "start": 5.07,
+      "lines": [{"speaker": "pir", "start": 5.07, "end": 7.02, "text": "আমার দল রাজনীতিমুক্ত,", "highlight": ["রাজনীতিমুক্ত"]}],
+      "actors": [
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "none", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": -1, "pose": "point"}, {"at": 0.2, "pose": "raise"}]},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "none"},
+        {"id": "card", "kind": "card", "x": 290, "y": 720, "scale": 0.82, "text": "দল", "stamp": "রাজনীতিমুক্ত", "stampAt": 0.85, "enter": "pop", "enterAt": 0.1}
+      ]
+    },
+    {
+      "tag": "প্রতিষ্ঠান", "bg": "stage", "start": 7.02,
+      "lines": [{"speaker": "pir", "start": 7.02, "end": 9.47, "text": "আমার প্রতিষ্ঠান রাজনীতিমুক্ত।", "highlight": ["রাজনীতিমুক্ত"]}],
+      "actors": [
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "none", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": -1, "pose": "raise"}, {"at": 0.2, "pose": "point"}]},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "none"},
+        {"id": "card", "kind": "card", "x": 290, "y": 720, "scale": 0.82, "text": "প্রতিষ্ঠান", "stamp": "রাজনীতিমুক্ত", "stampAt": 1.2, "enter": "pop", "enterAt": 0.1}
+      ]
+    },
+    {
+      "tag": "প্রশ্ন", "bg": "stage", "start": 9.47,
+      "lines": [
+        {"speaker": "crowd", "start": 9.47, "end": 10.15, "text": "ঠিক!", "highlight": ["ঠিক!"], "quote": true},
+        {"speaker": "pir", "start": 10.15, "end": 11.45, "text": "এইডা কে ঢুকাইছে?", "highlight": ["কে ঢুকাইছে?"]}
+      ],
+      "actors": [
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "none", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": -1, "pose": "point"}, {"at": "L1", "pose": "both-up"}]},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "none", "moods": [{"at": 0, "mood": "cheer"}, {"at": "L1", "mood": "shock"}]}
+      ],
+      "bubbles": [
+        {"actor": "crowd", "text": "ঠিক!", "at": 0.05, "dur": 0.7, "side": "left"},
+        {"actor": "pir", "text": "কে?", "at": "L1+0.4", "dur": 1.0, "side": "left"}
+      ]
+    },
+    {
+      "tag": "ইবলিশ", "bg": "stage", "start": 11.45,
+      "lines": [
+        {"speaker": "crowd", "start": 11.45, "end": 12.75, "text": "ইবলিশ!", "highlight": ["ইবলিশ!"], "quote": true},
+        {"speaker": "pir", "start": 12.75, "end": 13.9, "text": "হ্যাঁ? ইবলিশ!", "highlight": ["ইবলিশ!"]}
+      ],
+      "actors": [
+        {"id": "iblis", "kind": "shadow", "x": 250, "y": 1150, "scale": 0.85, "enter": "rise", "enterAt": 0.15,
+         "moods": [{"at": 0, "mood": "laugh"}, {"at": "L1+0.3", "mood": "shock"}],
+         "moves": [{"at": "L1+0.6", "dur": 0.45, "x": -320, "y": 1150}]},
+        {"id": "pir", "kind": "person", "x": 600, "y": 1255, "scale": 1.2, "enter": "none", "look": {"beard": "black", "cap": "tupi", "shawl": "#C9A55A"}, "poses": [{"at": -1, "pose": "both-up"}, {"at": "L1", "pose": "point"}], "flip": true},
+        {"id": "podium", "kind": "podium", "x": 600, "y": 1262, "scale": 1.1, "enter": "none"},
+        {"id": "crowd", "kind": "crowd", "x": 540, "y": 1445, "count": 6, "enter": "none", "moods": [{"at": 0, "mood": "cheer"}]}
+      ],
+      "bubbles": [
+        {"actor": "crowd", "text": "ইবলিশ!", "at": 0.05, "dur": 1.2, "side": "right"},
+        {"actor": "iblis", "text": "হি হি", "at": 0.6, "dur": 0.9, "side": "right"}
+      ]
+    }
+  ]
+}

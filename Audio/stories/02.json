@@ -1,0 +1,396 @@
+{
+ "title": "আর নিচে নামিস না",
+ "audio": "Audio/02.mp3",
+ "caption": "বাবা কালু রে, আর নিচে নামিস না 😄",
+ "scenes": [
+  {
+   "tag": "কালু",
+   "bg": "wall",
+   "start": 0,
+   "lines": [
+    {
+     "speaker": "pir",
+     "start": 0.0,
+     "end": 4.14,
+     "text": "বাবা কালু রে, আর একটু নিচে নামিস না।",
+     "highlight": [
+      "কালু",
+      "নিচে নামিস না"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "stairs",
+     "kind": "stairs",
+     "x": 20,
+     "y": 840,
+     "enter": "none",
+     "labels": [
+      "",
+      "ভদ্র সমাজ",
+      "কাপড়-চোপড়",
+      "বিপদ!"
+     ],
+     "scale": 1.3
+    },
+    {
+     "id": "pir",
+     "kind": "person",
+     "x": 130,
+     "y": 840,
+     "scale": 1.0,
+     "enter": "pop",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shawl": "#C9A55A"
+     },
+     "poses": [
+      {
+       "at": 0.3,
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "id": "kalu",
+     "kind": "person",
+     "x": 352,
+     "y": 996,
+     "scale": 1.0,
+     "enter": "drop",
+     "enterAt": 0.4,
+     "look": {
+      "beard": "none",
+      "cap": "none",
+      "shirt": "#3E6FB0",
+      "pants": "#2B3A55",
+      "mustache": true
+     },
+     "moods": [
+      {
+       "at": 2.4,
+       "mood": "shock"
+      }
+     ],
+     "poses": [
+      {
+       "at": 2.4,
+       "pose": "both-up"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "kalu",
+     "text": "হুঁ?",
+     "at": 1.6,
+     "dur": 0.9,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "tag": "ভদ্র সমাজ",
+   "bg": "wall",
+   "start": 4.14,
+   "lines": [
+    {
+     "speaker": "pir",
+     "start": 4.14,
+     "end": 7.37,
+     "text": "যতদূর পর্যন্ত নামছিস বাবা, এখনও ভদ্র সমাজে বলা যায়,",
+     "highlight": [
+      "ভদ্র সমাজে"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "stairs",
+     "kind": "stairs",
+     "x": 20,
+     "y": 840,
+     "enter": "none",
+     "labels": [
+      "",
+      "ভদ্র সমাজ",
+      "কাপড়-চোপড়",
+      "বিপদ!"
+     ],
+     "scale": 1.3
+    },
+    {
+     "id": "pir",
+     "kind": "person",
+     "x": 130,
+     "y": 840,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shawl": "#C9A55A"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "point"
+      },
+      {
+       "at": 1.2,
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "kalu",
+     "kind": "person",
+     "x": 352,
+     "y": 996,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "none",
+      "cap": "none",
+      "shirt": "#3E6FB0",
+      "pants": "#2B3A55",
+      "mustache": true
+     },
+     "moods": [
+      {
+       "at": 0.6,
+       "mood": "laugh"
+      }
+     ],
+     "poses": [
+      {
+       "at": 0.6,
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "id": "ok",
+     "kind": "card",
+     "x": 790,
+     "y": 600,
+     "scale": 0.85,
+     "text": "ভদ্র সমাজ",
+     "stamp": "এখনও চলে",
+     "stampAt": 1.6,
+     "enter": "pop",
+     "enterAt": 0.9
+    }
+   ]
+  },
+  {
+   "tag": "বিপদ",
+   "bg": "wall",
+   "start": 7.37,
+   "lines": [
+    {
+     "speaker": "pir",
+     "start": 7.37,
+     "end": 12.06,
+     "text": "কাপড়ে-চোপড়ে নামলে কিন্তু বিপদ হয়ে যাবে রে বাবা,",
+     "highlight": [
+      "কাপড়ে-চোপড়ে",
+      "বিপদ"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "stairs",
+     "kind": "stairs",
+     "x": 20,
+     "y": 840,
+     "enter": "none",
+     "labels": [
+      "",
+      "ভদ্র সমাজ",
+      "কাপড়-চোপড়",
+      "বিপদ!"
+     ],
+     "scale": 1.3
+    },
+    {
+     "id": "pir",
+     "kind": "person",
+     "x": 130,
+     "y": 840,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shawl": "#C9A55A"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "raise"
+      },
+      {
+       "at": 1.6,
+       "pose": "both-up"
+      }
+     ],
+     "moods": [
+      {
+       "at": 1.6,
+       "mood": "shock"
+      }
+     ]
+    },
+    {
+     "id": "kalu",
+     "kind": "person",
+     "x": 352,
+     "y": 996,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "none",
+      "cap": "none",
+      "shirt": "#3E6FB0",
+      "pants": "#2B3A55",
+      "mustache": true
+     },
+     "moves": [
+      {
+       "at": 0.9,
+       "dur": 0.5,
+       "x": 572,
+       "y": 1152,
+       "arc": 60
+      },
+      {
+       "at": 3.3,
+       "dur": 0.6,
+       "x": 352,
+       "y": 996,
+       "arc": 120
+      }
+     ],
+     "moods": [
+      {
+       "at": 1.5,
+       "mood": "sweat"
+      },
+      {
+       "at": 3.3,
+       "mood": "shock"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "pir",
+     "text": "খবরদার!",
+     "at": 1.7,
+     "dur": 1.3,
+     "side": "right"
+    },
+    {
+     "actor": "kalu",
+     "text": "বাপ রে!",
+     "at": 3.9,
+     "dur": 0.8,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "tag": "সাবধান",
+   "bg": "wall",
+   "start": 12.06,
+   "lines": [
+    {
+     "speaker": "pir",
+     "start": 12.06,
+     "end": 15.1,
+     "text": "আর নিচে নামিস না।",
+     "highlight": [
+      "নিচে নামিস না"
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "stairs",
+     "kind": "stairs",
+     "x": 20,
+     "y": 840,
+     "enter": "none",
+     "labels": [
+      "",
+      "ভদ্র সমাজ",
+      "কাপড়-চোপড়",
+      "বিপদ!"
+     ],
+     "scale": 1.3
+    },
+    {
+     "id": "pir",
+     "kind": "person",
+     "x": 130,
+     "y": 840,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "black",
+      "cap": "tupi",
+      "shawl": "#C9A55A"
+     },
+     "poses": [
+      {
+       "at": 0,
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "id": "kalu",
+     "kind": "person",
+     "x": 352,
+     "y": 996,
+     "scale": 1.0,
+     "enter": "none",
+     "look": {
+      "beard": "none",
+      "cap": "none",
+      "shirt": "#3E6FB0",
+      "pants": "#2B3A55",
+      "mustache": true
+     },
+     "moods": [
+      {
+       "at": 0,
+       "mood": "sweat"
+      }
+     ],
+     "poses": [
+      {
+       "at": 0.4,
+       "pose": "shiver"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "actor": "kalu",
+     "text": "আচ্ছা...",
+     "at": 1.6,
+     "dur": 1.2,
+     "side": "right"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "env": { "PYTHONIOENCODING": "utf-8" }
+  },
+  "tasks": [
+    {
+      "label": "0. আজকের ট্রেন্ডিং টপিকে কার্টুন ভিডিও",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "make", "--trending"],
+      "problemMatcher": []
+    },
+    {
+      "label": "1. ভিডিও বানাও (টপিক দিয়ে)",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "make", "${input:topic}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "2. শেষ ভিডিও পোস্ট করো",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "post", "latest"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3. topics.txt থেকে অটো ভিডিও",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "auto"],
+      "problemMatcher": []
+    },
+    {
+      "label": "4. সেটিংস চেক",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "check"],
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Facebook/Instagram সেটআপ",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "setup-meta"],
+      "problemMatcher": []
+    },
+    {
+      "label": "6. YouTube লগইন",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["agent.py", "youtube-login"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "topic",
+      "type": "promptString",
+      "description": "ভিডিওর টপিক লিখুন"
+    }
+  ]
+}

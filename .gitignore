@@ -1,0 +1,11 @@
+.env
+client_secret.json
+youtube_token.json
+.venv/
+output/
+logs/
+__pycache__/
+Videos/
+motion/node_modules/
+motion/public/build/
+motion/out/
